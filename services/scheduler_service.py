@@ -21,8 +21,8 @@ def start_scheduler():
     scheduler.add_job(
         run_daily_birthdays,
         trigger="cron",
-        hour=7,
-        minute=0,
+        hour=8,
+        minute=30,
         timezone="America/Campo_Grande",
     )
 
