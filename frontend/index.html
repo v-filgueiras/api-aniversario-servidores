@@ -3,94 +3,155 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Aniversário dos Servidores</title>
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#102039" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Envio automático de mensagens de aniversário aos servidores da Secretaria Municipal de Saúde de Três Lagoas." />
+  <link rel="icon" type="image/png" href="/frontend/assets/brasao.png" />
+  <title>Aniversários · Secretaria Municipal de Saúde</title>
+  <script src="/frontend/theme.js"></script>
   <link rel="stylesheet" href="/frontend/styles.css" />
 </head>
 <body>
-  <aside class="sidebar">
-    <div class="brand">
-      <div class="brand-mark">🎂</div>
-      <div><strong>Aniversários</strong><span>Servidores</span></div>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-layout-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol>
+  <symbol id="i-file-up" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/></symbol>
+  <symbol id="i-party-popper" viewBox="0 0 24 24"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.33c-.86-.34-1.82.2-1.98 1.11c-.11.7-.72 1.22-1.43 1.22H17"/><path d="m11 2 .33.82c.34.86-.2 1.82-1.11 1.98C9.52 4.9 9 5.52 9 6.23V7"/><path d="M11 13c1.93 1.93 2.83 4.17 2 5-.83.83-3.07-.07-5-2-1.93-1.93-2.83-4.17-2-5 .83-.83 3.07.07 5 2Z"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+  <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.77.04"/></symbol>
+  <symbol id="i-trash-2" viewBox="0 0 24 24"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+  <symbol id="i-mail-check" viewBox="0 0 24 24"><path d="M22 13V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h8"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/><path d="m16 19 2 2 4-4"/></symbol>
+  <symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol>
+  <symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M8 13h.01"/><path d="M12 13h.01"/><path d="M16 13h.01"/><path d="M8 17h.01"/><path d="M12 17h.01"/><path d="M16 17h.01"/></symbol>
+</svg>
+
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-brand">
+      <img src="/frontend/assets/logo-prefeitura-claro.png" alt="Prefeitura de Três Lagoas" width="384" height="167" />
+      <p>Secretaria de Saúde<span>Aniversários</span></p>
     </div>
-    <nav>
-      <button class="nav-item active" data-view="dashboard">⌂ <span>Dashboard</span></button>
-      <button class="nav-item" data-view="employees">👥 <span>Servidores</span></button>
-      <button class="nav-item" data-view="import">⇧ <span>Importar dados</span></button>
-      <button class="nav-item" data-view="birthdays">🎉 <span>Aniversariantes</span></button>
-      <button class="nav-item" data-view="history">↻ <span>Histórico</span></button>
+    <nav class="sidebar-nav" aria-label="Menu principal">
+      <div class="nav-group">
+        <ul>
+          <li><button type="button" class="nav-item active" data-view="dashboard" data-group="" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-layout-dashboard"/></svg><span>Dashboard</span></button></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">Cadastro</p>
+        <ul>
+          <li><button type="button" class="nav-item" data-view="employees" data-group="Cadastro"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>Servidores</span></button></li>
+          <li><button type="button" class="nav-item" data-view="import" data-group="Cadastro"><svg class="icon" aria-hidden="true"><use href="#i-file-up"/></svg><span>Importar dados</span></button></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">Envios</p>
+        <ul>
+          <li><button type="button" class="nav-item" data-view="birthdays" data-group="Envios"><svg class="icon" aria-hidden="true"><use href="#i-party-popper"/></svg><span>Aniversariantes</span></button></li>
+          <li><button type="button" class="nav-item" data-view="history" data-group="Envios"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span>Histórico</span></button></li>
+        </ul>
+      </div>
     </nav>
-    <div class="sidebar-footer"><span id="apiStatus" class="dot"></span> API</div>
+    <div class="sidebar-footer"><span id="apiStatus" class="dot"></span><span id="apiStatusText">Verificando API…</span></div>
   </aside>
 
-  <main class="main">
+  <div class="app">
     <header class="topbar">
-      <div><h1 id="pageTitle">Dashboard</h1><p id="pageSubtitle">Visão geral dos aniversários e envios.</p></div>
-      <button id="refreshButton" class="button secondary">Atualizar</button>
+      <div class="topbar-inner">
+        <button type="button" id="menuButton" class="icon-btn menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <p class="crumb"><span id="crumbGroup" class="crumb-group"></span><strong id="crumbItem">Dashboard</strong></p>
+        <button type="button" id="themeButton" class="icon-btn" aria-label="Usar tema escuro" title="Usar tema escuro"><svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      </div>
     </header>
 
-    <section id="view-dashboard" class="view active">
-      <div class="cards" id="dashboardCards"></div>
-      <div class="panel">
-        <div class="panel-header"><div><h2>Aniversariantes de hoje</h2><p>Servidores ativos que fazem aniversário hoje.</p></div><button id="sendTodayButton" class="button primary">Enviar mensagens</button></div>
-        <div id="todayBirthdays"></div>
+    <main id="conteudo" class="main" tabindex="-1">
+      <div class="page-header">
+        <div><h1 id="pageTitle">Dashboard</h1><p id="pageSubtitle">Visão geral dos aniversários e envios.</p></div>
+        <div class="page-actions"><button type="button" id="refreshButton" class="button secondary"><svg class="icon" aria-hidden="true"><use href="#i-refresh-cw"/></svg>Atualizar</button></div>
       </div>
-    </section>
 
-    <section id="view-employees" class="view">
-      <div class="toolbar">
-        <input id="employeeSearch" class="input grow" placeholder="Buscar por nome ou e-mail" />
-        <select id="employeeActive" class="input"><option value="">Todos</option><option value="true">Ativos</option><option value="false">Inativos</option></select>
-        <button id="newEmployeeButton" class="button primary">+ Novo servidor</button>
-      </div>
-      <div class="panel"><div id="employeesTable"></div><div class="pagination" id="employeePagination"></div></div>
-    </section>
-
-    <section id="view-import" class="view">
-      <div class="panel import-panel">
-        <div class="panel-header"><div><h2>Importar servidores</h2><p>Envie CSV ou XLSX. Colunas aceitas: nome/full_name, email, data_nascimento/birth_date e ativo/active.</p></div></div>
-        <label id="dropZone" class="drop-zone">
-          <input id="importFile" type="file" accept=".csv,.xlsx" hidden />
-          <span class="drop-icon">⇧</span>
-          <strong>Arraste o arquivo aqui</strong>
-          <span>ou clique para selecionar</span>
-          <small>CSV ou XLSX</small>
-        </label>
-        <div id="importActions" class="import-actions hidden">
-          <div id="fileName"></div>
-          <button id="previewImportButton" class="button secondary">Analisar arquivo</button>
+      <section id="view-dashboard" class="view active">
+        <div class="stats" id="dashboardCards"></div>
+        <div class="panel">
+          <div class="panel-header"><div><h2>Aniversariantes de hoje</h2><p>Servidores ativos que fazem aniversário hoje.</p></div><button type="button" id="sendTodayButton" class="button primary"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>Enviar mensagens</button></div>
+          <div id="todayBirthdays" class="table-scroll"></div>
         </div>
-        <div id="importPreview"></div>
-      </div>
-    </section>
+      </section>
 
-    <section id="view-birthdays" class="view">
-      <div class="toolbar"><select id="birthMonth" class="input"></select></div>
-      <div class="panel"><div id="birthdaysTable"></div></div>
-    </section>
+      <section id="view-employees" class="view">
+        <div class="toolbar">
+          <div class="search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="employeeSearch" class="input" type="search" placeholder="Buscar por nome ou e-mail" aria-label="Buscar por nome ou e-mail" /></div>
+          <select id="employeeActive" class="input" aria-label="Filtrar por situação"><option value="">Todos</option><option value="true">Ativos</option><option value="false">Inativos</option></select>
+          <button type="button" id="newEmployeeButton" class="button primary push"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Novo servidor</button>
+        </div>
+        <div class="panel"><div id="employeesTable" class="table-scroll"></div><div class="pagination" id="employeePagination"></div></div>
+      </section>
 
-    <section id="view-history" class="view">
-      <div class="toolbar">
-        <select id="historyStatus" class="input"><option value="">Todos os status</option><option value="sent">Enviado</option><option value="dry_run">Simulação</option><option value="failed">Falhou</option></select>
-        <input id="historyDate" class="input" type="date" />
-        <button id="historyFilterButton" class="button secondary">Filtrar</button>
-      </div>
-      <div class="panel"><div id="historyTable"></div></div>
-    </section>
-  </main>
+      <section id="view-import" class="view">
+        <div class="panel">
+          <div class="panel-header"><div><h2>Importar servidores</h2><p>Envie CSV ou XLSX. Colunas aceitas: nome/full_name, email, data_nascimento/birth_date e ativo/active.</p></div></div>
+          <div class="panel-body">
+            <label id="dropZone" class="drop-zone">
+              <input id="importFile" type="file" accept=".csv,.xlsx" class="sr-only" />
+              <svg class="icon" aria-hidden="true"><use href="#i-file-up"/></svg>
+              <span class="drop-text"><strong id="dropTitle">Arraste o arquivo aqui ou clique para selecionar</strong><small id="dropDetail">CSV ou XLSX</small></span>
+            </label>
+            <div id="importActions" class="import-actions hidden">
+              <button type="button" id="previewImportButton" class="button secondary">Analisar arquivo</button>
+            </div>
+            <div id="importPreview"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="view-birthdays" class="view">
+        <div class="toolbar"><select id="birthMonth" class="input" aria-label="Mês"></select></div>
+        <div class="panel"><div id="birthdaysTable" class="table-scroll"></div></div>
+      </section>
+
+      <section id="view-history" class="view">
+        <div class="toolbar">
+          <select id="historyStatus" class="input" aria-label="Filtrar por status"><option value="">Todos os status</option><option value="sent">Enviado</option><option value="dry_run">Simulação</option><option value="failed">Falhou</option></select>
+          <input id="historyDate" class="input" type="date" aria-label="Filtrar por data" />
+          <button type="button" id="historyFilterButton" class="button secondary">Filtrar</button>
+        </div>
+        <div class="panel"><div id="historyTable" class="table-scroll"></div></div>
+      </section>
+    </main>
+  </div>
 
   <dialog id="employeeDialog">
     <form id="employeeForm" method="dialog">
-      <div class="dialog-header"><div><h2 id="dialogTitle">Novo servidor</h2><p>Cadastre ou edite os dados.</p></div><button type="button" id="closeDialog" class="icon-button">×</button></div>
-      <input id="employeeId" type="hidden" />
-      <label>Nome completo<input id="fullName" class="input" required minlength="2" /></label>
-      <label>E-mail<input id="email" class="input" type="email" required /></label>
-      <label>Data de nascimento<input id="birthDate" class="input" type="date" required /></label>
-      <label class="check"><input id="active" type="checkbox" checked /> Servidor ativo</label>
+      <div class="dialog-header"><div><h2 id="dialogTitle">Novo servidor</h2><p>Cadastre ou edite os dados.</p></div><button type="button" id="closeDialog" class="icon-btn" aria-label="Fechar"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+      <div class="dialog-body">
+        <input id="employeeId" type="hidden" />
+        <label class="field"><span>Nome completo</span><input id="fullName" class="input" required minlength="2" /></label>
+        <label class="field"><span>E-mail</span><input id="email" class="input" type="email" required /></label>
+        <label class="field"><span>Data de nascimento</span><input id="birthDate" class="input" type="date" required /></label>
+        <label class="check"><input id="active" type="checkbox" checked /> Servidor ativo</label>
+      </div>
       <div class="dialog-actions"><button type="button" id="cancelDialog" class="button secondary">Cancelar</button><button type="submit" class="button primary">Salvar</button></div>
     </form>
   </dialog>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="/frontend/app.js"></script>
 </body>
 </html>
