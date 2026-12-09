@@ -241,11 +241,12 @@ def birthdays_month(month: int = Query(..., ge=1, le=12), db: Session = Depends(
 
 @router.post("/birthdays/send")
 def birthdays_send(db: Session = Depends(get_db)):
-    send_daily_birthdays(db)
+    result = send_daily_birthdays(db)
 
     return {
+        **result,
         "status": "ok",
-        "message": "Verificação de aniversários concluída."
+        "message": "Verificação de aniversários concluída.",
     }
 
 

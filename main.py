@@ -5,7 +5,6 @@ import uvicorn
 
 from routes.api import router
 from database.connect import Base, engine
-from services.scheduler_service import start_scheduler
 
 app = FastAPI()
 
@@ -19,11 +18,6 @@ Base.metadata.create_all(bind=engine)
 def serve_admin_page():
     return FileResponse("frontend/index.html")
 
-
-@app.on_event("startup")
-async def startup_event():
-
-    start_scheduler()
 
 if __name__ == "__main__":
 
